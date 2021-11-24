@@ -1,7 +1,7 @@
 <details>
 <summary>Types</summary>
 
-  - [ArrayLinkedList](/ArrayLinkedList)
+  - [ArrayLinkedList](/Home)
   - [ArrayLinkedList.Index](/ArrayLinkedList.Index)
   - [ArrayNode](/ArrayNode)
   - [Node](/Node)
